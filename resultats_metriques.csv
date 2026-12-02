@@ -1,0 +1,4 @@
+modèle,nb_clusters,bruit_%,DBCV,silhouette,davies_bouldin,ARI,AMI,homogénéité,complétude,ARI_tous_points,stabilité_ARI,temps_s
+DBSCAN,231,29.5181,0.183,0.268,0.4294,0.569,0.7969,0.8401,0.7932,0.161,0.8384,0.3771
+HDBSCAN,51,28.309,0.52,0.5246,0.4156,0.5945,0.8234,0.766,0.9067,0.1999,0.733,21.5645
+K-Means,51,0.0,-0.5777,0.5156,0.6196,0.4634,0.7875,0.7453,0.8515,0.4634,0.8323,1.4341
