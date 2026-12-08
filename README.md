@@ -81,6 +81,7 @@ Aucune bibliothèque à compiler : `HDBSCAN` vient de scikit-learn (≥ 1.3) et 
 - Frontières de plaques : Bird, P. (2003), *An updated digital model of plate boundaries*, G³ (modèle PB2002).
 - Traits de côte : [Natural Earth](https://www.naturalearthdata.com/) (domaine public).
 
-## Auteur
+## Auteurs
 
-Mohamed Ksiaa, LSI, ISSAT Sousse.
+- Mohamed Ksiaa ([@mohamedksiaa](https://github.com/mohamedksiaa)), LSI, ISSAT Sousse
+- Ranim ([@ranim-design](https://github.com/ranim-design))
