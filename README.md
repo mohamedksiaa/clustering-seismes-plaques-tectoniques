@@ -85,3 +85,4 @@ Aucune bibliothèque à compiler : `HDBSCAN` vient de scikit-learn (≥ 1.3) et 
 
 - Mohamed Ksiaa ([@mohamedksiaa](https://github.com/mohamedksiaa)), LSI, ISSAT Sousse
 - Ranim ([@ranim-design](https://github.com/ranim-design))
+- Zouhour ([@zouhourdaghrour](https://github.com/zouhourdaghrour))
